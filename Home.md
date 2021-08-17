@@ -1,0 +1,8 @@
+Welcome to the dowml wiki!
+
+Release process:
+* Update the version number in `src/dowml/__init__.py`
+* Update `CHANGES.txt` to give the name of this new release at the top of the changes
+* Push all of that to `master`
+* Wait for the [CI-build workflow](https://github.com/IBMDecisionOptimization/dowml/actions/workflows/build.yml) to run
+* In the root of the repo, `make upload-on-test` or `make upload-on-real`. This will fetch the last checked build from the CI-build workflow, upload it on (test) PyPi, and tag the repo with the version number suffixed by either `-test` or `-release`.
