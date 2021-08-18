@@ -1,6 +1,13 @@
 Welcome to the dowml wiki!
 
-Release process:
+# Testing the code
+```
+$ source dowml/bin/activate
+$ cd tests
+$ make quick basic slow fulltests
+```
+
+# Release process
 * Update the version number in `src/dowml/__init__.py`
 * Update `CHANGES.txt` to give the name of this new release at the top of the changes
 * Push all of that to `master`
