@@ -8,7 +8,7 @@ $ python -m venv dowml
 $ source dowml/bin/activate
 $ pip install -r requirements.txt
 ```
-You should then create an environment variable that holds your WML credentials: the various makefile targets assume that such a variable exists. For example, my ~/.bash_profile has something like this:
+You should then create an environment variable that holds your WML credentials: the various makefile targets assume that such a variable exists. For example, my `~/.bash_profile` has something like this:
 ```
 export DOWML_CREDENTIALS="{'apikey': '[redacted]', 'url': 'https://eu-de.ml.cloud.ibm.com', 'space_id': '4645be25-e08e-4a34-a475-ff3cd0dc9635'}"
 ```
