@@ -22,6 +22,20 @@ $ cd tests
 $ make quick basic slow fulltests
 ```
 
+To test the Interactive manually, one can run:
+```
+$ source dowml/bin/activate
+$ PYTHONPATH=src python src/dowml/interactive.py
+```
+
+But it is simpler to build locally and install the package:
+
+```
+$ source dowml/bin/activate
+$ make build install
+$ dowml
+```
+
 # Release process
 * Update the version number in `src/dowml/__init__.py`
 * Update `CHANGES.txt` to give the name of this new release at the top of the changes
