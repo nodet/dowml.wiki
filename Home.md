@@ -13,6 +13,8 @@ You should then create an environment variable that holds your WML credentials: 
 export DOWML_CREDENTIALS="{'apikey': '[redacted]', 'url': 'https://eu-de.ml.cloud.ibm.com', 'space_id': '4645be25-e08e-4a34-a475-ff3cd0dc9635'}"
 ```
 
+Another way to specify the credentials is to use the `$DOWML_CREDENTIALS_FILE` environment variable and give it a value that's a path to a credentials file.  This may be easier to setup on-the-fly to another file, rather than storing the file content in a `$DOWML_CREDENTIALS` variable.
+
 # Testing the code
 ```
 $ source dowml/bin/activate
