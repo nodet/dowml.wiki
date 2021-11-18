@@ -43,4 +43,4 @@ $ dowml
 * Push all of that to `master`
 * Wait for the [CI-build workflow](https://github.com/IBMDecisionOptimization/dowml/actions/workflows/build.yml) to run
 * In the root of the repo, `make upload-on-test` or `make upload-on-real`. This will fetch the last checked build from the CI-build workflow, upload it on (test) PyPi, and tag the repo with the version number suffixed by either `-test` or `-release`.
-* In `test/test-pypi`, run `make rebuild-env test_pypi_test_build` or `make rebuild-env test_pypi_build` to do a sanity check on the version that was just uploaded. These commands expect that _no_ Python virtual environment is active. The `make rebuild-env` will destroy the `test-pypi-venv` in `test/test-pypi` to make sure that `test_pypi_build` starts from an empty env.
+* In `test/test-pypi`, run `make rebuild_venv test_pypi_test_build` or `make rebuild_venv test_pypi_build` to do a sanity check on the version that was just uploaded. These commands expect that _no_ Python virtual environment is active. The `make rebuild-env` will destroy the `test-pypi-venv` in `test/test-pypi` to make sure that `test_pypi_build` starts from an empty env.
